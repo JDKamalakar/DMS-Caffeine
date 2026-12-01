@@ -7,6 +7,7 @@ import qs.Modules.Plugins
 import QtQuick.Layouts
 import QtQuick.Controls
 import QtQuick.Shapes
+import qs.DCommon.Widgets
 import "."
 
 PluginComponent {
@@ -288,7 +289,7 @@ PluginComponent {
                 spacing: Theme.spacingS
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     name: "local_cafe"
                     size: Theme.iconSizeSmall
                     color: root.pillColor
@@ -357,7 +358,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: 6
 
-                        DankIcon {
+                        DIcon {
                             name: "local_cafe"
                             size: 15
                             color: Theme.surfaceContainerHighest
@@ -390,7 +391,7 @@ PluginComponent {
                 spacing: Theme.spacingXS
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                DankIcon {
+                DIcon {
                     name: "local_cafe"
                     size: Theme.iconSizeSmall
                     color: root.pillColor
@@ -455,7 +456,7 @@ PluginComponent {
                     anchors.centerIn: parent
                     spacing: 4
 
-                    DankIcon {
+                    DIcon {
                         name: "local_cafe"
                         size: 14
                         color: Theme.surfaceContainerHighest
@@ -548,7 +549,7 @@ PluginComponent {
                     height: Theme.iconSizeSmall * 2.5
                     radius: height / 2
                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.2)
-                    DankIcon {
+                    DIcon {
                         name: "local_cafe"
                         size: Theme.iconSize
                         color: Theme.surfaceText
@@ -629,7 +630,7 @@ PluginComponent {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
                         
-                        DankIcon {
+                        DIcon {
                             id: toggleBtnIcon
                             name: "power_settings_new"
                             size: Theme.iconSizeSmall
@@ -655,7 +656,7 @@ PluginComponent {
                         }
                     }
 
-                    DankRipple {
+                    DRipple {
                         id: toggleRipple
                         rippleColor: Theme.surfaceText
                         cornerRadius: Theme.cornerRadius
@@ -689,7 +690,7 @@ PluginComponent {
                     anchors.leftMargin: Theme.spacingXS
                     anchors.rightMargin: Theme.spacingXS
                     spacing: Theme.spacingXS
-                    DankIcon {
+                    DIcon {
                         name: "timer"
                         size: Theme.iconSizeSmall
                         color: Theme.surfaceText
@@ -807,7 +808,7 @@ PluginComponent {
                                 }
                             }
 
-                            DankRipple {
+                            DRipple {
                                 id: optionRipple
                                 anchors.fill: parent
                                 cornerRadius: durationBg.tlrAnim
@@ -1172,7 +1173,7 @@ PluginComponent {
     }
 
     ccDetailContent: Component {
-        DankFlickable {
+        DFlickable {
             width: parent.width
             height: parent.height
             contentWidth: width
