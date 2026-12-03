@@ -3,7 +3,7 @@
   "name": "Caffeine Redesigned",
   "description": "Keep your screen awake and prevent system idle sleep with customizable timed presets and quick Control Center integration.",
   "category": "utilities",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "requires_dms": ">=2.0.0",
   "author": "JDKamalakar",
   "icon": "local_cafe",
