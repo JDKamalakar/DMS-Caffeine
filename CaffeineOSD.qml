@@ -5,6 +5,7 @@ import Quickshell.Wayland
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PanelWindow {
     id: osdRoot
@@ -231,7 +232,7 @@ PanelWindow {
                     ? Qt.rgba(Theme.surfaceVariantText.r, Theme.surfaceVariantText.g, Theme.surfaceVariantText.b, 0.14)
                     : Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.18)
 
-                DankIcon {
+                DIcon {
                     name: osdRoot.isTurnOffMode ? "bedtime" : "local_cafe"
                     size: 20
                     color: osdRoot.isTurnOffMode ? Theme.surfaceVariantText : Theme.primary

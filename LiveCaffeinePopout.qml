@@ -6,6 +6,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 Item {
     id: liveRoot
@@ -90,7 +91,7 @@ Item {
                         border.width: 1
                         border.color: Theme.withAlpha(Theme.primary, 0.4)
 
-                        DankIcon {
+                        DIcon {
                             name: "local_cafe"
                             size: 15
                             color: Theme.primary
@@ -122,7 +123,7 @@ Item {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         name: "notifications_active"
                         size: 16
                         color: Theme.primary
@@ -205,7 +206,7 @@ Item {
                         }
                         Behavior on x { NumberAnimation { duration: 300; easing.type: Easing.OutCubic } }
 
-                        DankIcon {
+                        DIcon {
                             name: liveRoot.selectedDuration === "infinity" ? "all_inclusive" : "local_cafe"
                             size: 13
                             color: Theme.onPrimary
@@ -266,7 +267,7 @@ Item {
                                 Behavior on color { ColorAnimation { duration: 150 } }
                                 Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                DankRipple {
+                                DRipple {
                                     id: hExtRip
                                     anchors.fill: parent
                                     cornerRadius: hExtBg.topLeftRadius
@@ -277,7 +278,7 @@ Item {
                                     anchors.centerIn: parent
                                     spacing: 6
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "add_circle_outline"
                                         size: 16
                                         color: Theme.primary
@@ -292,7 +293,7 @@ Item {
                                         anchors.verticalCenter: parent.verticalCenter
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: liveRoot.rootPlugin.customInputExpanded ? "expand_less" : "expand_more"
                                         size: 14
                                         color: Theme.withAlpha(Theme.primary, 0.7)
@@ -389,7 +390,7 @@ Item {
                                 Behavior on color { ColorAnimation { duration: 150 } }
                                 Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                DankRipple {
+                                DRipple {
                                     id: hInfRip
                                     anchors.fill: parent
                                     cornerRadius: hInfBg.topLeftRadius
@@ -400,7 +401,7 @@ Item {
                                     anchors.centerIn: parent
                                     spacing: 6
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "all_inclusive"
                                         size: 16
                                         color: Theme.primary
@@ -464,7 +465,7 @@ Item {
                                 Behavior on color { ColorAnimation { duration: 150 } }
                                 Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                DankRipple {
+                                DRipple {
                                     id: hStopRip
                                     anchors.fill: parent
                                     cornerRadius: hStopBg.topLeftRadius
@@ -475,7 +476,7 @@ Item {
                                     anchors.centerIn: parent
                                     spacing: 6
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "stop_circle"
                                         size: 16
                                         color: Theme.error
@@ -656,7 +657,7 @@ Item {
                         NumberAnimation { duration: 300; easing.type: Easing.OutCubic }
                     }
 
-                    DankIcon {
+                    DIcon {
                         name: liveRoot.selectedDuration === "infinity" ? "all_inclusive" : "local_cafe"
                         size: 15 // Smaller, refined icon inside vertical progress pill
                         color: liveRoot.progressThemeColor
@@ -717,7 +718,7 @@ Item {
                                 border.width: 1
                                 border.color: Theme.withAlpha(Theme.primary, 0.4)
 
-                                DankIcon {
+                                DIcon {
                                     name: "local_cafe"
                                     size: 15
                                     color: Theme.primary
@@ -749,7 +750,7 @@ Item {
                                 }
                             }
 
-                            DankIcon {
+                            DIcon {
                                 name: "notifications_active"
                                 size: 16
                                 color: Theme.primary
@@ -835,7 +836,7 @@ Item {
                                     Behavior on color { ColorAnimation { duration: 150 } }
                                     Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: vStopRip
                                         anchors.fill: parent
                                         cornerRadius: vStopBg.topLeftRadius
@@ -846,7 +847,7 @@ Item {
                                         anchors.centerIn: parent
                                         spacing: 6
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "stop_circle"
                                             size: 16
                                             color: Theme.error
@@ -916,7 +917,7 @@ Item {
                                     Behavior on color { ColorAnimation { duration: 150 } }
                                     Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: vInfRip
                                         anchors.fill: parent
                                         cornerRadius: vInfBg.topLeftRadius
@@ -927,7 +928,7 @@ Item {
                                         anchors.centerIn: parent
                                         spacing: 6
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "all_inclusive"
                                             size: 16
                                             color: Theme.primary
@@ -994,7 +995,7 @@ Item {
                                     Behavior on color { ColorAnimation { duration: 150 } }
                                     Behavior on border.color { ColorAnimation { duration: 150 } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: vExtRip
                                         anchors.fill: parent
                                         cornerRadius: vExtBg.topLeftRadius
@@ -1005,7 +1006,7 @@ Item {
                                         anchors.centerIn: parent
                                         spacing: 6
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "add_circle_outline"
                                             size: 16
                                             color: Theme.primary
@@ -1020,7 +1021,7 @@ Item {
                                             anchors.verticalCenter: parent.verticalCenter
                                         }
 
-                                        DankIcon {
+                                        DIcon {
                                             name: liveRoot.rootPlugin.customInputExpanded ? "expand_less" : "expand_more"
                                             size: 14
                                             color: Theme.withAlpha(Theme.primary, 0.7)
@@ -1125,7 +1126,7 @@ Item {
                             Layout.fillWidth: true
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "more_time"
                                 size: 16
                                 color: Theme.primary
@@ -1175,7 +1176,7 @@ Item {
                                     border.width: 1
                                     border.color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.25)
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "timer"
                                         size: 18
                                         color: Theme.primary
@@ -1282,14 +1283,14 @@ Item {
                                         opacity: vTickBtnItem.hasValidInput ? 1.0 : 0.4
                                         Behavior on opacity { NumberAnimation { duration: 150 } }
 
-                                        DankRipple {
+                                        DRipple {
                                             id: vTickRip
                                             anchors.fill: parent
                                             cornerRadius: vTickBg.topRightRadius
                                             rippleColor: Theme.primary
                                         }
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "check"
                                             size: 18
                                             color: vTickBtnItem.hasValidInput ? Theme.primary : Theme.surfaceVariantText
@@ -1367,7 +1368,7 @@ Item {
                         Layout.fillWidth: true
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "more_time"
                             size: 16
                             color: Theme.primary
@@ -1417,7 +1418,7 @@ Item {
                                 border.width: 1
                                 border.color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.25)
 
-                                DankIcon {
+                                DIcon {
                                     name: "timer"
                                     size: 18
                                     color: Theme.primary
@@ -1524,14 +1525,14 @@ Item {
                                     opacity: tickBtnItem.hasValidInput ? 1.0 : 0.4
                                     Behavior on opacity { NumberAnimation { duration: 150 } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: tickRip
                                         anchors.fill: parent
                                         cornerRadius: tickBg.topRightRadius
                                         rippleColor: Theme.primary
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "check"
                                         size: 18
                                         color: tickBtnItem.hasValidInput ? Theme.primary : Theme.surfaceVariantText

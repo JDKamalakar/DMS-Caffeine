@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modules.Settings.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -143,7 +144,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingXS
                 leftPadding: Theme.spacingM
-                DankIcon {
+                DIcon {
                     name: "tune"
                     size: 16
                     color: Theme.primary
@@ -198,7 +199,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "tune"
                                     size: 18
                                     color: Theme.primary
@@ -243,14 +244,14 @@ PluginSettings {
                                 Behavior on opacity { NumberAnimation { duration: 150 } }
                                 Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                DankRipple { 
+                                DRipple { 
                                     id: presetsRip
                                     anchors.fill: parent
                                     cornerRadius: parent.radius
                                     rippleColor: Theme.primary 
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     id: presetsResetIcon
                                     name: "restart_alt"
                                     size: 18
@@ -275,7 +276,7 @@ PluginSettings {
                             }
                         }
 
-                        DankTextField {
+                        DTextField {
                             id: presetsField
                             property string settingKey: "presets"
                             property string defaultValue: "5, 15, 30, 60, 120, infinity"
@@ -326,7 +327,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "schedule"
                                     size: 18
                                     color: Theme.primary
@@ -371,14 +372,14 @@ PluginSettings {
                                 Behavior on opacity { NumberAnimation { duration: 150 } }
                                 Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                DankRipple { 
+                                DRipple { 
                                     id: defaultDurationRip
                                     anchors.fill: parent
                                     cornerRadius: parent.radius
                                     rippleColor: Theme.primary 
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     id: defaultDurationResetIcon
                                     name: "restart_alt"
                                     size: 18
@@ -403,7 +404,7 @@ PluginSettings {
                             }
                         }
 
-                        DankDropdown {
+                        DDropdown {
                             id: defaultDurationDropdown
                             property string settingKey: "defaultDuration"
                             property string defaultValue: "infinity"
@@ -463,7 +464,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "add_circle_outline"
                                     size: 18
                                     color: Theme.primary
@@ -508,14 +509,14 @@ PluginSettings {
                                 Behavior on opacity { NumberAnimation { duration: 150 } }
                                 Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                DankRipple { 
+                                DRipple { 
                                     id: quickExtendRip
                                     anchors.fill: parent
                                     cornerRadius: parent.radius
                                     rippleColor: Theme.primary 
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     name: "restart_alt"
                                     size: 18
                                     anchors.centerIn: parent
@@ -539,7 +540,7 @@ PluginSettings {
                             }
                         }
 
-                        DankTextField {
+                        DTextField {
                             id: quickExtendField
                             property string settingKey: "quickExtendMinutes"
                             property string defaultValue: "5"
@@ -594,7 +595,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 name: "notifications"
                                 size: 18
                                 color: showToastsToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -623,7 +624,7 @@ PluginSettings {
                             }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: showToastsToggle
                             Layout.alignment: Qt.AlignVCenter
                             hideText: true
@@ -674,7 +675,7 @@ PluginSettings {
                             Layout.alignment: Qt.AlignVCenter
                             Behavior on color { ColorAnimation { duration: 150 } }
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "palette"
                                 size: 18
@@ -703,7 +704,7 @@ PluginSettings {
                             }
                         }
 
-                        DankToggle {
+                        DToggle {
                             id: colorfulProgressToggle
                             Layout.alignment: Qt.AlignVCenter
                             hideText: true
@@ -758,7 +759,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "desktop_windows"
                                     size: 18
                                     color: customOsdDropdown.currentValue !== "Off" ? Theme.primary : Theme.surfaceVariantText
@@ -804,14 +805,14 @@ PluginSettings {
                                 Behavior on opacity { NumberAnimation { duration: 150 } }
                                 Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                DankRipple {
+                                DRipple {
                                     id: customOsdRip
                                     anchors.fill: parent
                                     cornerRadius: parent.radius
                                     rippleColor: Theme.primary
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     name: "restart_alt"
                                     size: 18
                                     anchors.centerIn: parent
@@ -835,7 +836,7 @@ PluginSettings {
                             }
                         }
 
-                        DankDropdown {
+                        DDropdown {
                             id: customOsdDropdown
                             property string settingKey: "customOsdPosition"
                             property string defaultValue: "off"
@@ -908,7 +909,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "opacity"
                                     size: 18
                                     color: Theme.primary
@@ -952,13 +953,13 @@ PluginSettings {
                                 Behavior on opacity { NumberAnimation { duration: 150 } }
                                 Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                DankRipple {
+                                DRipple {
                                     anchors.fill: parent
                                     cornerRadius: parent.radius
                                     rippleColor: Theme.primary
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     name: "restart_alt"
                                     size: 18
                                     anchors.centerIn: parent
@@ -981,7 +982,7 @@ PluginSettings {
                             }
                         }
 
-                        DankSlider {
+                        DSlider {
                             id: osdOpacitySlider
                             property string settingKey: "osdOpacity"
                             Layout.fillWidth: true
@@ -1067,7 +1068,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "extension"
                             size: 16
                             color: Theme.primary
@@ -1083,7 +1084,7 @@ PluginSettings {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM
                         anchors.verticalCenter: parent.verticalCenter
