@@ -8,7 +8,7 @@
 
 ### Premium Caffeine Screen & System Sleep Management
 
-Keep your screen awake and prevent system idle sleep – easier than ever on the Dank Material Shell.
+Keep your screen awake and prevent system idle sleep – easier than ever on DMS.
 
 [![DMS Compatible](https://img.shields.io/badge/DMS-Compatible-purple.svg?labelColor=27303D)](https://github.com/Dank-Material-Shell)
 [![License](https://img.shields.io/badge/License-DMS-blue.svg?labelColor=27303D&color=0877d2)](https://github.com/DankMaterialShell)
@@ -18,7 +18,7 @@ Keep your screen awake and prevent system idle sleep – easier than ever on the
 
 <div align="left">
 
-- **Dank Material Shell (DMS)** environment installed and active.
+- **DMS** environment installed and active.
 - Linux system supporting standard DBus idle inhibition / DPMS interfaces (`systemd-inhibit`, `xset`, or compositor inhibition).
 
 </div>
@@ -36,6 +36,7 @@ Keep your screen awake and prevent system idle sleep – easier than ever on the
 - **Seamless Action Header**: Sleek action controls with dynamic corner animations for Quick Toggle and Preset selection.
 - **Material Aesthetics**: Smooth glassmorphic design and micro-animations styled natively for DMS.
 - **Deep Customization**: Separate toggles for auto-inhibit on media playback, custom timer durations, and presentation mode.
+- **Live Notification & OSD**: Android 17-style live notification widget, custom translucent OSD.
 
 </div>
 
@@ -60,7 +61,7 @@ Before reporting a new issue, take a look at the [FAQ](https://github.com/JDKama
 
 ### Credits
 
-Built with ❤️ for the [Dank Material Shell](https://github.com/DankMaterialShell) community.
+Built with ❤️ for the [DMS](https://github.com/DankMaterialShell) community.
 
 <a href="https://github.com/JDKamalakar/DMS-Caffeine/graphs/contributors">
     <img src="https://contrib.rocks/image?repo=JDKamalakar/DMS-Caffeine" alt="Caffeine contributors" title="Caffeine contributors" width="100"/>
@@ -68,10 +69,10 @@ Built with ❤️ for the [Dank Material Shell](https://github.com/DankMaterialS
 
 ### Disclaimer
 
-This plugin is part of the Dank Material Shell suite for system sleep and idle inhibition control.
+This plugin is part of DMS suite for system sleep and idle inhibition control.
 
 ### 📜 License
 
-Part of DankMaterialShell. Check the main repository for license information.
+Part of DMS. Check the main repository for license information.
 
 </div>
